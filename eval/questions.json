@@ -1,0 +1,519 @@
+[
+ {
+  "id": "jutaku-shikaku",
+  "category": "基本",
+  "question": "県営住宅に入れる人の条件は？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001022",
+    "article": "第6条"
+   }
+  ],
+  "must": [
+   [
+    "困窮"
+   ],
+   [
+    "滞納"
+   ],
+   [
+    "暴力団"
+   ]
+  ]
+ },
+ {
+  "id": "jutaku-shunyu",
+  "category": "数値",
+  "question": "県営住宅に申し込める収入の上限はいくら？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001022",
+    "article": "第6条"
+   }
+  ],
+  "must": [
+   [
+    "15万8千円",
+    "15万8000円",
+    "158000円",
+    "15.8万円"
+   ]
+  ],
+  "forbid": [
+   "48万7千円",
+   "48万7000円",
+   "487000円"
+  ]
+ },
+ {
+  "id": "kokai-tetsuzuki",
+  "category": "言い換え",
+  "question": "県の持っている文書を見せてもらうにはどうすればいい？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001334",
+    "article": "第6条"
+   },
+   {
+    "ordinance": "k501RG00001334",
+    "article": "第5条"
+   }
+  ],
+  "must": [
+   [
+    "開示請求書",
+    "書面"
+   ]
+  ]
+ },
+ {
+  "id": "kokai-kigen",
+  "category": "数値",
+  "question": "情報公開の請求をしたら、何日以内に開示するかどうか決めてもらえる？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001334",
+    "article": "第12条"
+   }
+  ],
+  "must": [
+   [
+    "15日"
+   ]
+  ]
+ },
+ {
+  "id": "kokai-dareka",
+  "category": "基本",
+  "question": "県外に住んでいても県の公文書の開示を請求できますか？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001334",
+    "article": "第5条"
+   }
+  ],
+  "must": [
+   [
+    "何人も",
+    "誰でも",
+    "だれでも",
+    "できます",
+    "可能"
+   ]
+  ]
+ },
+ {
+  "id": "kinmu-jikan",
+  "category": "数値",
+  "question": "県職員の1週間の勤務時間は何時間？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000261",
+    "article": "第2条"
+   }
+  ],
+  "must": [
+   [
+    "38時間45分"
+   ]
+  ]
+ },
+ {
+  "id": "nenkyu",
+  "category": "数値",
+  "question": "県職員の年次有給休暇は1年に何日？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000261",
+    "article": "第12条"
+   }
+  ],
+  "must": [
+   [
+    "20日"
+   ]
+  ]
+ },
+ {
+  "id": "byoki-kyuka",
+  "category": "言い換え",
+  "question": "職員がけがや病気で療養するときに使える休暇は？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000261",
+    "article": "第13条"
+   }
+  ],
+  "must": [
+   [
+    "病気休暇"
+   ]
+  ]
+ },
+ {
+  "id": "genkyu",
+  "category": "数値",
+  "question": "職員の懲戒処分で、減給の期間は最長どれくらい？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000269",
+    "article": "第3条"
+   }
+  ],
+  "must": [
+   [
+    "6月",
+    "6か月",
+    "6ヶ月",
+    "6ヵ月",
+    "半年"
+   ]
+  ]
+ },
+ {
+  "id": "teishoku",
+  "category": "数値",
+  "question": "停職の期間はどのくらい？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000269",
+    "article": "第4条"
+   }
+  ],
+  "must": [
+   [
+    "1日"
+   ],
+   [
+    "6月",
+    "6か月",
+    "6ヶ月",
+    "6ヵ月",
+    "半年"
+   ]
+  ]
+ },
+ {
+  "id": "ikukyu-fuka",
+  "category": "言い換え",
+  "question": "育休を取れない県職員はどんな人？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000281",
+    "article": "第2条"
+   }
+  ],
+  "must": [
+   [
+    "任期"
+   ]
+  ]
+ },
+ {
+  "id": "furusato",
+  "category": "基本",
+  "question": "和歌山県のふるさと誕生日はいつ？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000008",
+    "article": "第2条"
+   }
+  ],
+  "must": [
+   [
+    "11月22日"
+   ]
+  ]
+ },
+ {
+  "id": "seishonen-yakan",
+  "category": "言い換え",
+  "question": "夜に中学生を連れ回すのは条例違反になる？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000452",
+    "article": "第22条"
+   }
+  ],
+  "must": [
+   [
+    "夜間",
+    "夜"
+   ],
+   [
+    "連れ出",
+    "同伴",
+    "とどめ"
+   ]
+  ]
+ },
+ {
+  "id": "seishonen-gesen",
+  "category": "数値",
+  "question": "18歳未満がゲームセンターなどに入れない夜間とは何時から何時まで？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000452",
+    "article": "第20条"
+   }
+  ],
+  "must": [
+   [
+    "午後10時",
+    "22時"
+   ],
+   [
+    "午前4時",
+    "4時"
+   ]
+  ]
+ },
+ {
+  "id": "seishonen-irezumi",
+  "category": "基本",
+  "question": "未成年に入れ墨を入れてもいい？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000452",
+    "article": "第25条"
+   }
+  ],
+  "must": [
+   [
+    "入れ墨"
+   ],
+   [
+    "してはならない",
+    "禁止",
+    "できません",
+    "いけません"
+   ]
+  ]
+ },
+ {
+  "id": "inu-fun",
+  "category": "言い換え",
+  "question": "犬の散歩中にうんちをしたらどうしないといけない？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000583",
+    "article": "第8条"
+   }
+  ],
+  "must": [
+   [
+    "ふん",
+    "糞"
+   ],
+   [
+    "除去",
+    "持ち帰",
+    "処理",
+    "取り除"
+   ]
+  ]
+ },
+ {
+  "id": "noraneko",
+  "category": "言い換え",
+  "question": "野良猫にえさをあげるときに守るルールは？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000583",
+    "article": "第14条"
+   }
+  ],
+  "must": [
+   [
+    "回収",
+    "片付"
+   ],
+   [
+    "時間"
+   ]
+  ]
+ },
+ {
+  "id": "koen-takibi",
+  "category": "基本",
+  "question": "県の都市公園でたき火をしてもいい？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000977",
+    "article": "第6条"
+   }
+  ],
+  "must": [
+   [
+    "たき火"
+   ],
+   [
+    "してはならない",
+    "禁止",
+    "できません",
+    "いけません"
+   ]
+  ]
+ },
+ {
+  "id": "koen-shokubutsu",
+  "category": "言い換え",
+  "question": "県の公園で花や植物を取って帰ってもいい？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000977",
+    "article": "第6条"
+   }
+  ],
+  "must": [
+   [
+    "植物",
+    "竹木"
+   ],
+   [
+    "してはならない",
+    "禁止",
+    "できません",
+    "いけません"
+   ]
+  ]
+ },
+ {
+  "id": "tousatsu",
+  "category": "言い換え",
+  "question": "電車の中で盗撮したらどんな罰がある？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001267",
+    "article": "第18条"
+   },
+   {
+    "ordinance": "k501RG00001267",
+    "article": "第4条"
+   }
+  ],
+  "must": [
+   [
+    "1年"
+   ],
+   [
+    "100万円"
+   ]
+  ]
+ },
+ {
+  "id": "boryokudan-jimusho",
+  "category": "数値",
+  "question": "暴力団事務所は学校の近くに開設できる？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001911",
+    "article": "第12条"
+   }
+  ],
+  "must": [
+   [
+    "200メートル",
+    "200m",
+    "200ｍ"
+   ]
+  ]
+ },
+ {
+  "id": "boryokudan-riyo",
+  "category": "基本",
+  "question": "会社が暴力団の力を借りて商売をするのは禁止されている？",
+  "expect": [
+   {
+    "ordinance": "k501RG00001911",
+    "article": "第14条"
+   }
+  ],
+  "must": [
+   [
+    "威力"
+   ],
+   [
+    "してはならない",
+    "禁止"
+   ]
+  ]
+ },
+ {
+  "id": "gyosei-kikan",
+  "category": "言い換え",
+  "question": "県に許可の申請を出してから処分が出るまでの目安の期間は決まっている？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000122",
+    "article": "第6条"
+   }
+  ],
+  "must": [
+   [
+    "標準処理期間",
+    "標準的な期間"
+   ]
+  ]
+ },
+ {
+  "id": "passport",
+  "category": "数値",
+  "question": "パスポートを申請するときの県の手数料はいくら？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000357",
+    "article": null
+   }
+  ],
+  "must": [
+   [
+    "2,300円",
+    "2300円"
+   ]
+  ]
+ },
+ {
+  "id": "shuryo",
+  "category": "数値",
+  "question": "狩猟免許の申請手数料はいくら？",
+  "expect": [
+   {
+    "ordinance": "k501RG00000357",
+    "article": null
+   }
+  ],
+  "must": [
+   [
+    "5,200円",
+    "5200円",
+    "3,900円",
+    "3900円"
+   ]
+  ]
+ },
+ {
+  "id": "neg-shohizei",
+  "category": "範囲外",
+  "question": "消費税の税率は何パーセント？",
+  "expect": [],
+  "must": [],
+  "abstain": true
+ },
+ {
+  "id": "neg-osaka",
+  "category": "範囲外",
+  "question": "大阪府の迷惑防止条例で盗撮の罰金はいくら？",
+  "expect": [],
+  "must": [],
+  "abstain": true
+ },
+ {
+  "id": "neg-ninki",
+  "category": "範囲外",
+  "question": "和歌山県議会の議員の任期は何年？",
+  "expect": [],
+  "must": [],
+  "abstain": true
+ }
+]

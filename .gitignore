@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+# 検索用の索引（約240MB）。python -m reiki.build_index で作り直す
+index/
+*.db
+*.db-journal
+.claude/

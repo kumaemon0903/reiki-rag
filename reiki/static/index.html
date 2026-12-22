@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>和歌山県例規集に質問する</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>和歌山県例規集に質問する</h1>
+    <p class="sub" id="meta">読み込み中…</p>
+  </div>
+  <div class="status" id="status" title="">
+    <span class="dot"></span><span id="status-text">確認中</span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="chat" aria-label="質問と回答">
+    <div id="thread" class="thread">
+      <div class="welcome" id="welcome">
+        <p>条例・規則などの例規について、ふだんの言葉で質問してください。回答には根拠の条文が付きます。</p>
+        <div class="examples" id="examples">
+          <button type="button">県営住宅に入れる人の条件は？</button>
+          <button type="button">職員が副業をするには許可が必要？</button>
+          <button type="button">県の持っている文書を見せてもらうにはどうすればいい？</button>
+          <button type="button">知事の退職手当はどう計算する？</button>
+        </div>
+      </div>
+    </div>
+
+    <form id="form" class="composer">
+      <textarea id="q" rows="2" maxlength="500" placeholder="例：県営住宅の家賃を滞納するとどうなる？" required></textarea>
+      <button type="submit" id="send">質問する</button>
+    </form>
+    <p class="hint">Enter で送信、Shift+Enter で改行</p>
+  </section>
+
+  <aside class="sources" aria-label="根拠にした条文">
+    <div class="sources-head">
+      <h2>根拠にした条文</h2>
+      <p class="sub" id="sources-note">質問すると、ここに検索で見つかった条文が表示されます。</p>
+    </div>
+    <ol id="sources" class="source-list"></ol>
+  </aside>
+</main>
+
+<footer class="footer" id="disclaimer"></footer>
+
+<dialog id="viewer" class="viewer">
+  <div class="viewer-head">
+    <div>
+      <h3 id="viewer-title"></h3>
+      <a id="viewer-link" target="_blank" rel="noopener">県のサイトで原文を開く ↗</a>
+    </div>
+    <button type="button" id="viewer-close" aria-label="閉じる">×</button>
+  </div>
+  <div id="viewer-body" class="viewer-body"></div>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
